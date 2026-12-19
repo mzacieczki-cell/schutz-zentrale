@@ -1,0 +1,5 @@
+# Persönliche Laufzeitdaten der Schutz-Zentrale (Protokoll, Wächter-Basis, Einstellungen)
+schutz-zentrale/daten/
+# werden bei "-Einrichten" mit dem eigenen Pfad erzeugt
+schutz-zentrale/*.vbs
+*.tmp
